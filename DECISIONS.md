@@ -2,6 +2,16 @@
 
 Newest first. One line of *what* and one of *why*.
 
+## 2026-12-10 — A save-session skill for every project
+- **What:** a personal skill, `save-session`, in `C:\Users\Invate\.claude\skills\save-session\`. I type
+  `/save-session` (or say "save the session" / "wrap it up") at the end of a session. Claude writes a dated note to
+  that project's memory folder: what got done, decisions and why, what's broken, uncommitted work, and the first step
+  next time. It also keeps a short `last-session.md`. It never writes to the repo, commits or pushes.
+- **Why:** git records *what* changed but not *why* or what's next. The notes go to memory, not the repo, and only a
+  one-line pointer goes in the index that loads every session, so the start of each session stays cheap. It costs
+  about one reply's worth of tokens per save. A free script that logs git activity when a session closes is parked
+  until this skill has proved itself.
+
 ## 2026-10-28 — My dissertation first, one numbered track, Rosalind 3× a week
 - **What:**
   - The video is slimmed to 16 sessions (G2): Regex and Project #4 skipped, the ML chapter kept. Finishes 16 Nov.
