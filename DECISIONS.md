@@ -2,6 +2,15 @@
 
 Newest first. One line of *what* and one of *why*.
 
+## 2026-12-14 — Every save-session also copies the project to my USB stick
+- **What:** `/save-session` now runs a free script (`sync_to_usb.ps1`, in the skill's folder). The script copies the
+  project to `D:\Projects\<project>`, the session notes to `D:\Projects\Claude_backup\`, and the skill itself to the
+  stick. Then it shows the PC / GitHub / USB versions. It never deletes anything on the stick, never pushes, and says
+  so if the stick isn't plugged in. The 10 old files on the stick from before the 28 Oct restructure are kept for now.
+- **Why:** I want PC, GitHub and USB to end on the same version without having to think about it. It follows the
+  same layout and no-delete rule as my full backup (`backup_to_usb.ps1` in the trading bot repo), so the two never
+  fight.
+
 ## 2026-12-10 — A save-session skill for every project
 - **What:** a personal skill, `save-session`, in `C:\Users\Invate\.claude\skills\save-session\`. I type
   `/save-session` (or say "save the session" / "wrap it up") at the end of a session. Claude writes a dated note to
