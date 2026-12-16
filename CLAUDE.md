@@ -36,12 +36,21 @@ connects to PM2.5 v2 or the job.
 - `.env` — Telegram token. Git-ignored. Never print it, never commit it, never ask Manny to paste it into chat.
 
 ## Every session
-1. Run `python plan/goal.py` and say what's due / overdue in one or two lines.
-2. Ask what he's working on today; follow the routine card (learning → PM2.5 v2 or Rosalind → career).
-3. When a task is finished: `python plan/goal.py done <id>` — celebrate it properly.
-4. Sundays: the Coach pre-fills `private/reviews/<date>.md`; go through it with him, then update `this_week` in
+1. **Read Manny-Brain first.** It's Manny's private notes repo, next to this one (`C:\Users\Invate\Downloads\Manny-Brain`;
+   on the MacBook, its clone).
+   - Pull it (`git -C ../Manny-Brain pull`).
+   - Read `Data_Science---Project/MEMORY.md` and `last-session.md`, and open the other notes when they're relevant.
+   - Read and follow `SHARED_RULES.md`.
+
+   **This repo is public, so Claude's memory notes never go in it.** They live in Claude's memory and in Manny-Brain.
+   `/save-session` copies them there and pushes Manny-Brain, on Manny's standing yes (2026-12-16). Pushes to this
+   repo still need his yes each time, after the shared rules' personal-details check.
+2. Run `python plan/goal.py` and say what's due / overdue in one or two lines.
+3. Ask what he's working on today; follow the routine card (learning → PM2.5 v2 or Rosalind → career).
+4. When a task is finished: `python plan/goal.py done <id>` — celebrate it properly.
+5. Sundays: the Coach pre-fills `private/reviews/<date>.md`; go through it with him, then update `this_week` in
    `plan/goals.json` (the Mentor's plan for next week). Last Sunday of the month: the Strategist's review.
-5. Work days are after an 08:00–18:00 job: the routine is `company/ROUTINE_CARD.md` (~2.5h weekdays, 5h Saturday).
+6. Work days are after an 08:00–18:00 job: the routine is `company/ROUTINE_CARD.md` (~2.5h weekdays, 5h Saturday).
 
 ## Standards (borrowed from his trading desk — these are what employers want to see)
 - **Write the question and plan before touching the data** (what would convince me? what would prove me wrong?).
